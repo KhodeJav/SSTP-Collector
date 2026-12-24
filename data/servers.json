@@ -1,349 +1,333 @@
 {
-  "last_update": "2026-12-22T04:57:37.040071+00:00",
+  "last_update": "2026-12-24T04:17:16.005288+00:00",
   "servers": [
     {
       "hostname": "2i6.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
-    },
-    {
-      "hostname": "fing.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
       "hostname": "laud.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "public-vpn-118.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "public-vpn-108.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "public-vpn-120.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "public-vpn-113.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "public-vpn-148.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "public-vpn-117.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
+    },
+    {
+      "hostname": "public-vpn-151.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
       "hostname": "public-vpn-186.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "public-vpn-195.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "public-vpn-189.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "public-vpn-214.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "public-vpn-194.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "public-vpn-217.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "public-vpn-201.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "public-vpn-220.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "public-vpn-202.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "public-vpn-240.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "public-vpn-204.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "public-vpn-44.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "public-vpn-222.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "public-vpn-53.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "public-vpn-226.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "public-vpn-55.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "public-vpn-230.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "public-vpn-71.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "public-vpn-234.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "public-vpn-75.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "public-vpn-251.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "public-vpn-95.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "public-vpn-252.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn100383739.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "public-vpn-261.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn105075797.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "public-vpn-90.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn110060260.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "public-vpn-98.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn111698412.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn103832537.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn142898473.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn116713335.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn147580804.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn140213830.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn158493306.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn177869360.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn168987812.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn186778836.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
+    },
+    {
+      "hostname": "vpn189075188.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
       "hostname": "vpn198732322.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn239866555.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn199996561.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn241694986.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn210599978.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn247592511.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn213335463.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
+    },
+    {
+      "hostname": "vpn236138998.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
+    },
+    {
+      "hostname": "vpn241084617.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
+    },
+    {
+      "hostname": "vpn243982902.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
       "hostname": "vpn254588575.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn262831086.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn260016517.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn274400950.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn285486729.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn314046814.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn302973296.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn324168628.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn303866838.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn343930795.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn308777803.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn386189651.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn326012796.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn400267652.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn333824249.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
+    },
+    {
+      "hostname": "vpn365529984.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
+    },
+    {
+      "hostname": "vpn388072280.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
+    },
+    {
+      "hostname": "vpn397955876.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
+    },
+    {
+      "hostname": "vpn398662535.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
       "hostname": "vpn401160899.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn459624604.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn408435278.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn466390704.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn416596627.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn479407213.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn444365835.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn484862665.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn490466648.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn561067742.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn577919859.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn580134559.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn582729051.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn581122911.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
-    },
-    {
-      "hostname": "vpn583815286.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
-    },
-    {
-      "hostname": "vpn584377130.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
-    },
-    {
-      "hostname": "vpn599181757.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
-    },
-    {
-      "hostname": "vpn604348602.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
-    },
-    {
-      "hostname": "vpn607845372.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
-    },
-    {
-      "hostname": "vpn611290657.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn606410142.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
       "hostname": "vpn614799280.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn664227637.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn659619016.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn666055544.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn669570732.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn666966147.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn678436306.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn674013794.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn684265182.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn690047693.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn705444347.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn721529125.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn708709471.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn723194404.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn716109838.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn727791350.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn736555992.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn739046807.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn756339455.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn776438975.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn757870457.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn777651061.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn761093832.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn786784802.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn825915245.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn802410318.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn837092144.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn802679548.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn841038279.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn805306369.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn855688522.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn818512537.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn862880736.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn822636741.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn887613862.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn832583593.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn890396486.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn835280998.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn893442734.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn838701359.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn900296010.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn855340230.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn911387478.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn857876262.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn914058380.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn858962315.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn937509069.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn859005905.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn940687113.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn866532853.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn959083547.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn885476520.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn982262633.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     },
     {
-      "hostname": "vpn906428200.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
-    },
-    {
-      "hostname": "vpn913143347.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
-    },
-    {
-      "hostname": "vpn955509225.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
-    },
-    {
-      "hostname": "vpn964639149.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
-    },
-    {
-      "hostname": "vpn965205483.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
-    },
-    {
-      "hostname": "vpn986723868.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
-    },
-    {
-      "hostname": "vpn989831977.opengw.net",
-      "added_at": "2026-12-22T04:57:37.040012+00:00"
+      "hostname": "vpn988046136.opengw.net",
+      "added_at": "2026-12-24T04:17:16.005241+00:00"
     }
   ]
 }
